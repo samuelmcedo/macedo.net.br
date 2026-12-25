@@ -119,6 +119,24 @@
       }
       .google-search button:hover{background:var(--ink-2)}
       .google-search button:active{transform:scale(.98)}
+
+      .icloud-mail{
+        display:flex;align-items:center;gap:12px;min-width:0;max-width:100%;
+        min-height:58px;margin-top:14px;padding:8px 20px 8px 8px;
+        background:#fff;border:1px solid var(--line);border-radius:999px;
+        font-size:16px;font-weight:700;color:var(--ink);text-decoration:none;
+        transition:border-color .15s ease,background .15s ease,transform .15s ease;
+      }
+      .icloud-mail:hover{border-color:var(--gold);background:var(--sky)}
+      .icloud-mail:active{transform:scale(.99)}
+      .icloud-mail .icon-icloud{
+        width:42px;height:42px;flex:0 0 42px;border-radius:50%;
+        display:grid;place-items:center;color:#fff;
+        background:linear-gradient(160deg,#63c7f7 0%,#2f8ff0 55%,#1d6ff2 100%);
+      }
+      .icloud-mail .icon-icloud svg{width:22px;height:22px;fill:currentColor}
+      .icloud-mail .icloud-sub{font-weight:500;color:var(--muted)}
+      .icloud-mail .icloud-arrow{margin-left:auto;flex:0 0 auto;color:var(--muted);font-size:18px;line-height:1}
       .visually-hidden{
         position:absolute;width:1px;height:1px;margin:-1px;padding:0;
         overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
@@ -137,6 +155,8 @@
         .contact .icon{width:38px;height:38px;flex-basis:38px}
         .google-search{margin-top:22px;padding-left:15px;gap:10px}
         .google-search button{padding:0 17px}
+        .icloud-mail{margin-top:12px;padding-right:16px;font-size:15.5px}
+        .icloud-mail .icon-icloud{width:38px;height:38px;flex-basis:38px}
       }
       @media (max-width:380px){
         .contacts{grid-template-columns:1fr}
@@ -227,6 +247,14 @@
           <input type="hidden" name="hl" value="pt-BR" />
           <button type="submit">Pesquisar</button>
         </form>
+
+        <a class="icloud-mail" href="https://www.icloud.com/mail" target="_blank" rel="noopener" aria-label="Acessar o iCloud Mail para ver meus e-mails (abre em nova aba)">
+          <span class="icon-icloud" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </span>
+          <span>iCloud Mail <span class="icloud-sub">· acessar meus e-mails</span></span>
+          <span class="icloud-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
     </main>
 
