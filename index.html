@@ -97,7 +97,7 @@
 
       .google-search{
         display:flex;align-items:center;gap:12px;min-width:0;max-width:100%;
-        margin-top:28px;padding:6px 6px 6px 18px;
+        margin-top:14px;padding:6px 6px 6px 18px;
         background:#fff;border:1px solid var(--line);border-radius:999px;
         transition:border-color .15s ease,box-shadow .15s ease;
       }
@@ -122,7 +122,7 @@
 
       .icloud-mail{
         display:flex;align-items:center;gap:12px;min-width:0;max-width:100%;
-        min-height:58px;margin-top:14px;padding:8px 20px 8px 8px;
+        min-height:58px;margin-top:28px;padding:8px 20px 8px 8px;
         background:#fff;border:1px solid var(--line);border-radius:999px;
         font-size:16px;font-weight:700;color:var(--ink);text-decoration:none;
         transition:border-color .15s ease,background .15s ease,transform .15s ease;
@@ -153,9 +153,9 @@
         .contacts{margin-top:30px;gap:12px}
         .contact{min-height:60px;padding:10px 14px;font-size:15.5px;gap:11px}
         .contact .icon{width:38px;height:38px;flex-basis:38px}
-        .google-search{margin-top:22px;padding-left:15px;gap:10px}
+        .google-search{margin-top:12px;padding-left:15px;gap:10px}
         .google-search button{padding:0 17px}
-        .icloud-mail{margin-top:12px;padding-right:16px;font-size:15.5px}
+        .icloud-mail{margin-top:22px;padding-right:16px;font-size:15.5px}
         .icloud-mail .icon-icloud{width:38px;height:38px;flex-basis:38px}
       }
       @media (max-width:380px){
@@ -240,14 +240,6 @@
           </a>
         </nav>
 
-        <form class="google-search" action="https://www.google.com/search" method="get" target="_blank" rel="noopener" role="search" aria-label="Pesquisa no Google">
-          <svg class="g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34a853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09A11.99 11.99 0 0 0 12 24z"/><path fill="#fbbc05" d="M5.27 14.29A7.2 7.2 0 0 1 4.89 12c0-.8.14-1.57.38-2.29V6.62H1.29a12 12 0 0 0 0 10.76l3.98-3.09z"/><path fill="#ea4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42A11.98 11.98 0 0 0 12 0 11.99 11.99 0 0 0 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"/></svg>
-          <label class="visually-hidden" for="google-q">Pesquisar no Google</label>
-          <input id="google-q" name="q" type="search" placeholder="Pesquisar no Google" autocomplete="off" enterkeyhint="search" required />
-          <input type="hidden" name="hl" value="pt-BR" />
-          <button type="submit">Pesquisar</button>
-        </form>
-
         <a class="icloud-mail" href="https://www.icloud.com/mail" target="_blank" rel="noopener" aria-label="Acessar o iCloud Mail para acessar e-mails (abre em nova aba)">
           <span class="icon-icloud" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
@@ -255,6 +247,14 @@
           <span>iCloud Mail <span class="icloud-sub">· acessar e-mails</span></span>
           <span class="icloud-arrow" aria-hidden="true">↗</span>
         </a>
+
+        <form class="google-search" action="https://www.google.com/search" method="get" target="_blank" rel="noopener" role="search" aria-label="Pesquisa no Google">
+          <svg class="g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34a853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09A11.99 11.99 0 0 0 12 24z"/><path fill="#fbbc05" d="M5.27 14.29A7.2 7.2 0 0 1 4.89 12c0-.8.14-1.57.38-2.29V6.62H1.29a12 12 0 0 0 0 10.76l3.98-3.09z"/><path fill="#ea4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42A11.98 11.98 0 0 0 12 0 11.99 11.99 0 0 0 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"/></svg>
+          <label class="visually-hidden" for="google-q">Pesquisar no Google</label>
+          <input id="google-q" name="q" type="search" placeholder="Pesquisar no Google" autocomplete="off" enterkeyhint="search" required />
+          <input type="hidden" name="hl" value="pt-BR" />
+          <button type="submit">Pesquisar</button>
+        </form>
       </div>
     </main>
 
