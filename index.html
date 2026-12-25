@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="Macedo — macedo.net.br e alvesmacedo.com. Acesso ao iCloud Mail e pesquisa no Google." />
     <link rel="icon" href="data:," />
     <title>Macedo</title>
@@ -27,8 +28,15 @@
       @media (prefers-reduced-motion:reduce){
         *{transition:none!important;animation:none!important}
       }
+      html{
+        min-height:100%;
+        background:#ffffff;
+      }
       body{
         margin:0;
+        width:100%;
+        min-height:100vh;
+        min-height:100svh;
         min-height:100dvh;
         display:grid;
         place-items:center;
@@ -36,9 +44,7 @@
         font-family:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;
         color:var(--text);
         line-height:1.5;
-        background:
-          radial-gradient(circle at 50% 18%,rgba(255,255,255,.98) 0 18rem,rgba(255,255,255,0) 34rem),
-          linear-gradient(155deg,#ffffff 0%,#f4f7fc 58%,#e9eff8 100%);
+        background:#ffffff;
       }
       a{color:inherit}
       :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -49,22 +55,10 @@
         overflow:hidden;
         padding:clamp(28px,4.5vw,44px) clamp(24px,6vw,64px) clamp(32px,4.5vw,44px);
         text-align:center;
-        background:rgba(255,255,255,.92);
-        border:1px solid var(--line);
-        box-shadow:0 24px 64px rgba(29,49,87,.13);
+        background:transparent;
+        border:0;
+        box-shadow:none;
       }
-      .panel::before,
-      .panel::after{
-        content:"";
-        position:absolute;
-        width:290px;
-        height:290px;
-        border:1px solid rgba(154,113,29,.16);
-        border-radius:50%;
-        pointer-events:none;
-      }
-      .panel::before{top:-190px;left:-150px}
-      .panel::after{right:-170px;bottom:-210px}
 
       .family-photo{
         position:relative;
