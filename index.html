@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#ffffff" />
-    <meta name="description" content="Macedo — macedo.net.br e alvesmacedo.com. Acesso ao iCloud Mail e pesquisa no Google." />
+    <meta name="description" content="Macedo — macedo.net.br e alvesmacedo.com. Acesso ao iCloud Mail." />
     <link rel="icon" href="data:," />
     <title>Macedo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -166,52 +166,6 @@
       .icloud-sub{font-weight:500;color:var(--muted)}
       .icloud-arrow{margin-left:auto;flex:0 0 auto;color:var(--muted);font-size:18px;line-height:1}
 
-      .google-search{
-        display:flex;
-        align-items:center;
-        gap:12px;
-        min-width:0;
-        max-width:100%;
-        padding:7px 7px 7px 19px;
-        background:#fff;
-        border:1px solid var(--line);
-        border-radius:999px;
-        transition:border-color .15s ease,box-shadow .15s ease;
-      }
-      .google-search:hover{border-color:#bcc7dc}
-      .google-search:focus-within{
-        border-color:var(--gold);
-        box-shadow:0 0 0 3px rgba(154,113,29,.17);
-      }
-      .g-icon{width:21px;height:21px;flex:0 0 21px}
-      .google-search input{
-        flex:1 1 auto;
-        min-width:0;
-        border:0;
-        outline:0;
-        background:transparent;
-        color:var(--text);
-        font:inherit;
-        font-size:16px;
-        padding:10px 0;
-      }
-      .google-search input::placeholder{color:var(--muted);opacity:1}
-      .google-search button{
-        flex:0 0 auto;
-        min-height:48px;
-        padding:0 23px;
-        border:0;
-        border-radius:999px;
-        background:var(--ink);
-        color:#fff;
-        font:inherit;
-        font-size:15.5px;
-        font-weight:700;
-        cursor:pointer;
-        transition:background .15s ease,transform .15s ease;
-      }
-      .google-search button:hover{background:var(--ink-2)}
-      .google-search button:active{transform:scale(.98)}
       .visually-hidden{
         position:absolute;
         width:1px;
@@ -241,13 +195,10 @@
         .actions{margin-top:26px;gap:12px}
         .icloud-mail{min-height:60px;padding-right:18px;font-size:15.5px}
         .icon-icloud{width:42px;height:42px;flex-basis:42px}
-        .google-search{padding-left:16px;gap:10px}
-        .google-search button{padding:0 18px}
       }
       @media (max-width:360px){
         .panel{padding-inline:16px}
         .icloud-sub{display:block}
-        .google-search button{padding-inline:15px}
       }
     </style>
   </head>
@@ -272,13 +223,6 @@
           <span class="icloud-arrow" aria-hidden="true">↗</span>
         </a>
 
-        <form class="google-search" action="https://www.google.com/search" method="get" target="_self" role="search" aria-label="Pesquisa no Google">
-          <svg class="g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34a853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09A11.99 11.99 0 0 0 12 24z"/><path fill="#fbbc05" d="M5.27 14.29A7.2 7.2 0 0 1 4.89 12c0-.8.14-1.57.38-2.29V6.62H1.29a12 12 0 0 0 0 10.76l3.98-3.09z"/><path fill="#ea4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42A11.98 11.98 0 0 0 12 0 11.99 11.99 0 0 0 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"/></svg>
-          <label class="visually-hidden" for="google-q">Pesquisar no Google</label>
-          <input id="google-q" name="q" type="search" placeholder="Pesquisar no Google" autocomplete="off" enterkeyhint="search" required />
-          <input type="hidden" name="hl" value="pt-BR" />
-          <button type="submit">Pesquisar</button>
-        </form>
       </div>
     </main>
   </body>
